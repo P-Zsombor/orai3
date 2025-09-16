@@ -1,0 +1,60 @@
+﻿<Window x:Class="orai3.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:orai3"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition/>
+            <ColumnDefinition Width="2*"/>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+        </Grid.ColumnDefinitions>
+        
+        <Label Content="Strength" Grid.Row="0" Grid.Column="0"/>
+        <Slider Value="{Binding Str}" Minimum="0" Maximum="100" Grid.Row="0" Grid.Column="1"/>
+        <Label Content="{Binding Str}" Grid.Row="0" Grid.Column="2"/>
+
+        <Label Content="Dexterity" Grid.Row="1" Grid.Column="0"/>
+        <Slider Value="{Binding Dex}" Minimum="0" Maximum="100" Grid.Row="1" Grid.Column="1"/>
+        <Label Content="{Binding Dex}" Grid.Row="1" Grid.Column="2"/>
+
+        <Label Content="Constitution" Grid.Row="2" Grid.Column="0"/>
+        <Slider Value="{Binding Con}" Minimum="0" Maximum="100" Grid.Row="2" Grid.Column="1"/>
+        <Label Content="{Binding Con}" Grid.Row="2" Grid.Column="2"/>
+
+        <Label Content="Intelligence" Grid.Row="3" Grid.Column="0"/>
+        <Slider Value="{Binding Int}" Minimum="0" Maximum="100" Grid.Row="3" Grid.Column="1"/>
+        <Label Content="{Binding Int}" Grid.Row="3" Grid.Column="2"/>
+
+        <Label Content="Wisdom" Grid.Row="4" Grid.Column="0"/>
+        <Slider Value="{Binding Wis}" Minimum="0" Maximum="100" Grid.Row="4" Grid.Column="1"/>
+        <Label Content="{Binding Wis}" Grid.Row="4" Grid.Column="2"/>
+
+        <Label Content="Charisma" Grid.Row="5" Grid.Column="0"/>
+        <Slider Value="{Binding Cha}" Minimum="0" Maximum="100" Grid.Row="5" Grid.Column="1"/>
+        <Label Content="{Binding Cha}" Grid.Row="5" Grid.Column="2"/>
+
+        <Button Content="Create new character" Command="{Binding NewCharacterCommand}" Grid.Row="6" Grid.Column="1"/>
+
+        <Image Source="{Binding Img}" Grid.Column="3" Grid.Row="1" Grid.ColumnSpan="3" Grid.RowSpan="3"/>
+
+        <Button Content="1" Command="{Binding ChangeImgCommand}" CommandParameter="1" Grid.Column="3" Grid.Row="5"/>
+        <Button Content="2" Command="{Binding ChangeImgCommand}" CommandParameter="2" Grid.Column="4" Grid.Row="5"/>
+        <Button Content="3" Command="{Binding ChangeImgCommand}" CommandParameter="3" Grid.Column="5" Grid.Row="5"/>
+    </Grid>
+</Window>
